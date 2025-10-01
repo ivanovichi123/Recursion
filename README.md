@@ -1,0 +1,1 @@
+A simple code to practice recursion in javascript
